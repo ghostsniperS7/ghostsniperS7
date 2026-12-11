@@ -96,10 +96,6 @@
   <img src="https://streak-stats.demolab.com/?user=ghostsniperS7&theme=tokyo-night&hide_border=true" alt="Safwan's GitHub Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ghostsniperS7&theme=tokyo-night&hide_border=true&area=true" width="96%" alt="Contribution Activity Graph" />
-</p>
-
 <!-- Animated Footer Banner -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C88A4B,50:1E293B,100:0F172A&height=110&section=footer" width="100%" alt="Footer Wave" />
